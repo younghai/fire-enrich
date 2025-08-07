@@ -33,6 +33,7 @@ const PRESET_FIELDS: EnrichmentField[] = [
   { name: 'revenue', displayName: 'Revenue', description: 'The annual revenue of the company', type: 'string', required: false },
   { name: 'fundingRaised', displayName: 'Funding Raised', description: 'Total funding raised by the company', type: 'string', required: false },
   { name: 'fundingStage', displayName: 'Funding Stage', description: 'The current funding stage (e.g., Pre-seed, Seed, Series A, Series B, Series C, Series D+, IPO)', type: 'string', required: false },
+  { name: 'campaignAutomationService', displayName: 'Campaign Automation Service', description: 'The campaign automation service used by the company (e.g., ActiveCampaign, HubSpot, Customer.io)', type: 'string', required: false },
 ];
 
 export function UnifiedEnrichmentView({ rows, columns, onStartEnrichment }: UnifiedEnrichmentViewProps) {
